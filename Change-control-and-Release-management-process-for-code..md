@@ -26,4 +26,4 @@ These are the general guidelines we are following up for change control and rele
 * Deployments to staging and production can be done only by the application owners.
 
 
-
+![release-management-process](https://github.com/Archimydes/docs-public/raw/main/wiki-attachments/release-management.png)
