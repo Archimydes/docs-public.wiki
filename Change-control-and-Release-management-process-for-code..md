@@ -1,6 +1,6 @@
 These are the general guidelines we are following up for change control and release management for all of the Archimydes project.
 
-# Change control
+## Change control
 
 * Change requests are created in https://archimydes.atlassian.net/jira/<project>
 * Change requests are then prioritised and assigned to the devs.
@@ -12,7 +12,7 @@ These are the general guidelines we are following up for change control and rele
 * Post review and approvals (min 1), the code will be merged to the `development` branch.
 * Only the repository owners will be allowed to merge the code into the `development` branch.
 
-# Release Management
+## Release Management
 
 * We do manual releases to staging and production environments periodically.
 * Once we have aggregated changes merged to the development branch, those will be manually merged to `staging` branch.
