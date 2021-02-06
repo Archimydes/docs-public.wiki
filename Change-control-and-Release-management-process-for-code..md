@@ -20,6 +20,8 @@ These are the general guidelines we are following up for change control and rele
 * Code repositories, will have the scripts to perform deployment.
 * All `npm` repositories, will have `npm deploy:staging` as a `script` task.
 * Once verified on staging env, the branch will then be merged into the `production` branch.
+* A release tag is added to the `production` branch.
+* Release tag should follow semantic versioning. (https://semver.org/)
 * Any issues, identified in staging will need a fix in `development` branch first before moving to `staging`.
 * Deployments to staging and production can be done only by the application owners.
 
